@@ -1,0 +1,212 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MISSION ARBEITSMARKT</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="brand">◈ TASKFORCE <span>ARBEITSMARKT</span></div>
+  <div id="headerStatus">● EINSATZZENTRALE ONLINE</div>
+</header>
+
+<main>
+
+<!-- STARTSEITE -->
+<section id="start">
+  <div class="eyebrow">BUNDESWEITE EINSATZLEITUNG</div>
+
+  <h1>MISSION<br><em>ARBEITSMARKT</em></h1>
+
+  <p class="lead">
+    Drei Fälle. Zwei Instrumente. Eine zentrale Frage:
+    Wie soll der Staat eingreifen, wenn der Arbeitsmarkt
+    unter Druck gerät?
+  </p>
+
+  <div class="panel">
+    <h2>Du leitest das Krisenteam.</h2>
+    <p>
+      Analysiere verschiedene Situationen auf dem deutschen
+      Arbeitsmarkt. Entscheide, welche wirtschaftspolitischen
+      Maßnahmen sinnvoll sind und berücksichtige dabei
+      Beschäftigte, Unternehmen und den Staat.
+    </p>
+
+    <div class="stats">
+      <div class="stat"><b>15:00</b><small>Spielzeit</small></div>
+      <div class="stat"><b>03</b><small>Missionen</small></div>
+      <div class="stat"><b>100</b><small>Punkte</small></div>
+    </div>
+
+    <button onclick="beginGame()">
+      EINSATZ STARTEN →
+    </button>
+  </div>
+
+  <div class="panel">
+    <h2>Einsatzübersicht</h2>
+
+    <div class="mission-row">
+      <b>01 – Der Lohn-Check</b>
+      <span>Gesetzlicher Mindestlohn · 5 Min.</span>
+    </div>
+
+    <div class="mission-row">
+      <b>02 – Auftrags-Schock</b>
+      <span>Kurzarbeitergeld · 5 Min.</span>
+    </div>
+
+    <div class="mission-row">
+      <b>03 – Der Krisenrat</b>
+      <span>Vergleich und Gesamtbewertung · 5 Min.</span>
+    </div>
+  </div>
+</section>
+
+
+<!-- SPIELBEREICH -->
+<section id="game" class="hidden">
+
+  <div class="eyebrow" id="missionLabel">
+    MISSION 01 / 03
+  </div>
+
+  <div class="hud">
+    <span id="missionName">DER LOHN-CHECK</span>
+    <span>PUNKTE: <b id="scoreNow">0</b> / 100</span>
+    <span id="timer">05:00</span>
+  </div>
+
+  <div class="bar">
+    <i id="progress"></i>
+  </div>
+
+  <div class="panel">
+
+    <div class="case-tag" id="caseTag"></div>
+
+    <h2 id="caseTitle"></h2>
+
+    <p id="caseIntro"></p>
+
+    <div class="evidence" id="evidence"></div>
+
+    <div class="quote" id="controversy"></div>
+
+    <div class="question">
+
+      <div class="eyebrow" id="questionStep"></div>
+
+      <h3 id="questionText"></h3>
+
+      <div class="options" id="options"></div>
+
+      <div id="feedback"></div>
+
+    </div>
+
+    <div class="actions">
+      <span id="hint">Lies die Fallakte sorgfältig.</span>
+
+      <button id="nextBtn"
+        onclick="nextStep()" disabled>
+        ENTSCHEIDUNG BESTÄTIGEN →
+      </button>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ENDERGEBNIS -->
+<section id="finish" class="hidden">
+
+  <div class="panel end">
+
+    <div class="eyebrow">EINSATZBERICHT · ABGESCHLOSSEN</div>
+
+    <h1>GUTE ARBEIT,<br><em>TASKFORCE.</em></h1>
+
+    <div class="result-score" id="finalScore">0</div>
+
+    <p id="rank"></p>
+    <p id="finalText"></p>
+
+    <div class="panel">
+      <h3>Dein Bewertungsauftrag</h3>
+
+      <p>
+        Welche Maßnahme ist in welcher Situation sinnvoll?
+        Beziehe mindestens zwei Perspektiven ein:
+        Beschäftigte, Unternehmen oder Staat.
+        Nenne außerdem jeweils eine Grenze oder ein Risiko.
+      </p>
+    </div>
+
+    <button onclick="location.reload()">
+      SPIEL NEU STARTEN ↻
+    </button>
+
+  </div>
+</section>
+
+</main>
+
+
+<!-- QUELLENFENSTER -->
+<footer>
+  <button onclick="document.getElementById('sources').showModal()">
+    ⓘ QUELLEN
+  </button>
+</footer>
+
+<dialog id="sources">
+
+  <h2>Quellenverzeichnis</h2>
+
+  <h3>Schulbuch</h3>
+  <p>
+    Gemeinschaftskunde 11/12 – Wirtschaftspolitik und
+    internationale Beziehungen, Kursstufe fünfstündig,
+    herausgegeben von Erik Müller, Baden-Württemberg,
+    S. 127–129.
+  </p>
+
+  <h3>Weitere Quellen</h3>
+
+  <p>
+    Bundesministerium für Arbeit und Soziales:
+    <a href="https://www.bmas.de/DE/Arbeit/Arbeitsrecht/Mindestlohn/informationen-zum-mindestlohn.html">
+      Gesetzlicher Mindestlohn
+    </a>
+  </p>
+
+  <p>
+    Bundesministerium für Arbeit und Soziales:
+    <a href="https://www.bmas.de/DE/Arbeit/Arbeitsfoerderung/Beschaeftigungssicherung/kug.html">
+      Kurzarbeitergeld
+    </a>
+  </p>
+
+  <p>
+    Bundesagentur für Arbeit:
+    <a href="https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/kurzarbeitergeld-arbeitnehmer">
+      Informationen zum Kurzarbeitergeld
+    </a>
+  </p>
+
+  <button onclick="document.getElementById('sources').close()">
+    SCHLIESSEN
+  </button>
+
+</dialog>
+
+<script src="script.js"></script>
+
+</body>
+</html>
