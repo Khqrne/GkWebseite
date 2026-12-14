@@ -7,6 +7,7 @@
 <title>MISSION ARBEITSMARKT</title>
 <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
 <header>
@@ -17,186 +18,492 @@
 <main>
 
 <!-- STARTSEITE -->
+
 <section id="start">
+
   <div class="eyebrow">BUNDESWEITE EINSATZLEITUNG</div>
 
   <h1>MISSION<br><em>ARBEITSMARKT</em></h1>
 
   <p class="lead">
-    Drei Fälle. Zwei Instrumente. Eine zentrale Frage:
-    Wie soll der Staat eingreifen, wenn der Arbeitsmarkt
-    unter Druck gerät?
+    Eine Region. Eine Wirtschaftskrise. 100 Budgetpunkte.
+    Ihr entscheidet über die Zukunft des Arbeitsmarktes.
   </p>
 
   <div class="panel">
-    <h2>Du leitest das Krisenteam.</h2>
+
+    <h2>Willkommen in der Taskforce.</h2>
+
     <p>
-      Analysiere verschiedene Situationen auf dem deutschen
-      Arbeitsmarkt. Entscheide, welche wirtschaftspolitischen
-      Maßnahmen sinnvoll sind und berücksichtige dabei
-      Beschäftigte, Unternehmen und den Staat.
+      Eine deutsche Industrieregion steckt in einer
+      wirtschaftlichen Krise. Unternehmen kämpfen mit
+      Auftragsrückgängen, während viele Beschäftigte
+      unter niedrigen Löhnen leiden.
+    </p>
+
+    <p>
+      Eure Aufgabe ist es, die Lage zu analysieren,
+      wirtschaftspolitische Maßnahmen auszuwählen
+      und ein eigenes Konzept zu entwickeln.
     </p>
 
     <div class="stats">
-      <div class="stat"><b>15:00</b><small>Spielzeit</small></div>
-      <div class="stat"><b>03</b><small>Missionen</small></div>
-      <div class="stat"><b>100</b><small>Punkte</small></div>
+      <div class="stat">
+        <b>15 MIN</b>
+        <small>Spielzeit</small>
+      </div>
+
+      <div class="stat">
+        <b>100 BP</b>
+        <small>Gesamtbudget</small>
+      </div>
+
+      <div class="stat">
+        <b>3</b>
+        <small>Phasen</small>
+      </div>
     </div>
 
     <button onclick="beginGame()">
       EINSATZ STARTEN →
     </button>
+
   </div>
 
   <div class="panel">
-    <h2>Einsatzübersicht</h2>
+
+    <h2>Deine drei Einsatzphasen</h2>
 
     <div class="mission-row">
-      <b>01 – Der Lohn-Check</b>
-      <span>Gesetzlicher Mindestlohn · 5 Min.</span>
+      <b>01 – Lageanalyse</b>
+      <span>Informieren und Situation verstehen · 5 Min.</span>
     </div>
 
     <div class="mission-row">
-      <b>02 – Auftrags-Schock</b>
-      <span>Kurzarbeitergeld · 5 Min.</span>
+      <b>02 – Politische Entscheidungen</b>
+      <span>100 Budgetpunkte verteilen · 5 Min.</span>
     </div>
 
     <div class="mission-row">
-      <b>03 – Der Krisenrat</b>
-      <span>Vergleich und Gesamtbewertung · 5 Min.</span>
+      <b>03 – Folgen und Bewertung</b>
+      <span>Strategie begründen und beurteilen · 5 Min.</span>
     </div>
+
   </div>
+
 </section>
 
 
-<!-- SPIELBEREICH -->
+<!-- SPIEL -->
+
 <section id="game" class="hidden">
 
-  <div class="eyebrow" id="missionLabel">
-    MISSION 01 / 03
+  <div class="eyebrow" id="phaseLabel">
+    PHASE 01 / 03
   </div>
 
   <div class="hud">
-    <span id="missionName">DER LOHN-CHECK</span>
-    <span>PUNKTE: <b id="scoreNow">0</b> / 100</span>
+
+    <span id="phaseName">LAGEANALYSE</span>
+
     <span id="timer">05:00</span>
+
   </div>
 
   <div class="bar">
     <i id="progress"></i>
   </div>
 
-  <div class="panel">
 
-    <div class="case-tag" id="caseTag"></div>
+  <!-- PHASE 1 -->
 
-    <h2 id="caseTitle"></h2>
+  <div id="phase1" class="panel">
 
-    <p id="caseIntro"></p>
+    <div class="case-tag">FALLAKTE · REGIONALE WIRTSCHAFTSKRISE</div>
 
-    <div class="evidence" id="evidence"></div>
+    <h2>Die Region steht vor einer Krise.</h2>
 
-    <div class="quote" id="controversy"></div>
+    <p>
+      Ihr seid die neu gegründete wirtschaftspolitische
+      Taskforce einer deutschen Industrieregion.
+      Die Landesregierung stellt euch 100 Budgetpunkte
+      zur Verfügung, um den regionalen Arbeitsmarkt
+      zu stabilisieren.
+    </p>
+
+    <h3>Die aktuelle Situation</h3>
+
+    <div class="evidence">
+
+      <article>
+        <h3>Industrie in Schwierigkeiten</h3>
+        <p>
+          Ein großer Automobilzulieferer verliert wichtige
+          Aufträge. Die Produktion geht zurück.
+          Der Betrieb erwägt Entlassungen.
+        </p>
+      </article>
+
+      <article>
+        <h3>Niedrige Einkommen</h3>
+        <p>
+          Viele Menschen in der Region arbeiten im
+          Niedriglohnsektor. Trotz Vollzeitbeschäftigung
+          reicht ihr Einkommen teilweise kaum zum Leben.
+        </p>
+      </article>
+
+      <article>
+        <h3>Probleme der Unternehmen</h3>
+        <p>
+          Kleine Betriebe klagen über steigende
+          Personalkosten und befürchten, dass weitere
+          Lohnsteigerungen ihre wirtschaftliche Lage
+          verschlechtern.
+        </p>
+      </article>
+
+      <article>
+        <h3>Konflikt der Interessen</h3>
+        <p>
+          Gewerkschaften fordern bessere Löhne und
+          Arbeitsplatzsicherheit. Arbeitgeberverbände
+          warnen vor zusätzlichen Belastungen.
+        </p>
+      </article>
+
+    </div>
+
+    <div class="quote">
+      Die Landesregierung erwartet von euch ein Konzept,
+      das sowohl soziale Gerechtigkeit als auch die
+      wirtschaftliche Stabilität der Region berücksichtigt.
+    </div>
+
+    <h2>Deine Informationsakte</h2>
+
+    <h3>Maßnahme A: Gesetzlicher Mindestlohn</h3>
+
+    <p>
+      Der gesetzliche Mindestlohn wurde 2015 eingeführt.
+      Er legt eine verbindliche Lohnuntergrenze fest.
+      Gewerkschaften betonen die soziale Schutzfunktion,
+      die Stärkung der Kaufkraft und die Verbesserung
+      der Einkommenssituation.
+    </p>
+
+    <p>
+      Arbeitgeberverbände kritisieren dagegen mögliche
+      Kostensteigerungen, Belastungen für kleinere Betriebe
+      und Risiken für die Beschäftigung.
+    </p>
+
+    <h3>Maßnahme B: Kurzarbeitergeld</h3>
+
+    <p>
+      Kurzarbeitergeld ersetzt einen Teil des
+      ausgefallenen Nettoentgelts, wenn Unternehmen
+      vorübergehend erheblich weniger Arbeit haben.
+      Es soll Entlassungen verhindern und Fachkräfte
+      im Betrieb halten.
+    </p>
+
+    <p>
+      Grundsätzlich beträgt es 60 % des ausgefallenen
+      pauschalierten Nettoentgelts, bei Beschäftigten
+      mit mindestens einem Kind 67 %.
+    </p>
+
+    <p>
+      Eine Grenze besteht darin, dass Kurzarbeitergeld
+      keine dauerhaft unrentablen Unternehmen retten
+      oder strukturelle Probleme lösen kann.
+    </p>
+
+    <div class="quote">
+      Denkt daran: Beide Maßnahmen verfolgen
+      unterschiedliche Ziele. Der Mindestlohn schützt
+      vor zu niedrigen Stundenlöhnen. Kurzarbeitergeld
+      sichert Beschäftigung bei vorübergehendem
+      Arbeitsausfall.
+    </div>
+
+    <button onclick="nextPhase(2)">
+      INFORMATIONEN AUSWERTEN →
+    </button>
+
+  </div>
+
+
+  <!-- PHASE 2 -->
+
+  <div id="phase2" class="panel hidden">
+
+    <div class="case-tag">PHASE 02 · POLITISCHE ENTSCHEIDUNGEN</div>
+
+    <h2>Ihr habt 100 Budgetpunkte.</h2>
+
+    <p>
+      Jetzt müsst ihr handeln. Verteilt die 100 Punkte
+      auf die folgenden vier Maßnahmen.
+      Überlegt, welche Probleme am dringendsten sind
+      und welche Maßnahmen den größten Nutzen bringen.
+    </p>
+
+    <div class="budget-box">
+
+      <span>VERFÜGBARES RESTBUDGET</span>
+
+      <div class="budget-number">
+        <span id="remaining">100</span>
+        <small> / 100 BP</small>
+      </div>
+
+      <div class="bar">
+        <i id="budgetProgress"></i>
+      </div>
+
+      <p id="budgetMessage">
+        Ihr habt noch 100 Budgetpunkte zur Verfügung.
+      </p>
+
+    </div>
+
+
+    <div class="measure">
+
+      <h3>1. Mindestlohnkontrollen</h3>
+
+      <p>
+        Mehr Kontrollen sollen sicherstellen,
+        dass Unternehmen den gesetzlichen Mindestlohn
+        tatsächlich einhalten. Beschäftigte sollen
+        besser vor Lohndumping geschützt werden.
+      </p>
+
+      <label for="mindestlohn">
+        Budgetpunkte:
+        <b id="mindestlohnValue">0</b>
+      </label>
+
+      <input id="mindestlohn" type="range"
+        min="0" max="100" value="0"
+        oninput="updateBudget()">
+
+    </div>
+
+
+    <div class="measure">
+
+      <h3>2. Kurzarbeitergeld</h3>
+
+      <p>
+        Die Unterstützung von Unternehmen und
+        Beschäftigten während des vorübergehenden
+        Auftragsrückgangs soll Entlassungen verhindern
+        und Fachkräfte sichern.
+      </p>
+
+      <label for="kurzarbeit">
+        Budgetpunkte:
+        <b id="kurzarbeitValue">0</b>
+      </label>
+
+      <input id="kurzarbeit" type="range"
+        min="0" max="100" value="0"
+        oninput="updateBudget()">
+
+    </div>
+
+
+    <div class="measure">
+
+      <h3>3. Weiterbildung und Umschulung</h3>
+
+      <p>
+        Beschäftigte sollen neue Qualifikationen erwerben,
+        um auch in anderen Bereichen arbeiten zu können.
+        Dies hilft besonders bei langfristigem Strukturwandel.
+      </p>
+
+      <label for="weiterbildung">
+        Budgetpunkte:
+        <b id="weiterbildungValue">0</b>
+      </label>
+
+      <input id="weiterbildung" type="range"
+        min="0" max="100" value="0"
+        oninput="updateBudget()">
+
+    </div>
+
+
+    <div class="measure">
+
+      <h3>4. Arbeitsvermittlung</h3>
+
+      <p>
+        Die Vermittlung zwischen Arbeitssuchenden
+        und Unternehmen wird verstärkt. Ziel ist es,
+        offene Stellen schneller zu besetzen und
+        Arbeitslosigkeit zu reduzieren.
+      </p>
+
+      <label for="vermittlung">
+        Budgetpunkte:
+        <b id="vermittlungValue">0</b>
+      </label>
+
+      <input id="vermittlung" type="range"
+        min="0" max="100" value="0"
+        oninput="updateBudget()">
+
+    </div>
+
+    <div class="quote">
+      Es gibt keine Musterlösung. Ihr müsst selbst
+      entscheiden, welche Maßnahmen für eure Region
+      am wichtigsten sind.
+    </div>
+
+    <button id="decisionButton"
+      onclick="nextPhase(3)" disabled>
+      STRATEGIE BESTÄTIGEN →
+    </button>
+
+  </div>
+
+
+  <!-- PHASE 3 -->
+
+  <div id="phase3" class="panel hidden">
+
+    <div class="case-tag">PHASE 03 · FOLGEN UND BEWERTUNG</div>
+
+    <h2>Die ersten Auswirkungen werden sichtbar.</h2>
+
+    <p>
+      Eure Maßnahmen wurden umgesetzt. Die wirtschaftliche
+      Situation entwickelt sich abhängig von eurer
+      Schwerpunktsetzung.
+    </p>
+
+    <div id="consequences"></div>
+
+    <h2>Begründet eure Entscheidung.</h2>
+
+    <p>
+      Erklärt, warum ihr euer Budget genau so verteilt habt.
+      Bezieht dabei mindestens zwei unterschiedliche
+      Perspektiven ein.
+    </p>
 
     <div class="question">
 
-      <div class="eyebrow" id="questionStep"></div>
+      <h3>Leitfragen für eure Begründung</h3>
 
-      <h3 id="questionText"></h3>
-
-      <div class="options" id="options"></div>
-
-      <div id="feedback"></div>
+      <ul>
+        <li>Warum habt ihr den Mindestlohn besonders stark oder schwach berücksichtigt?</li>
+        <li>Warum habt ihr euch für oder gegen eine stärkere Förderung durch Kurzarbeitergeld entschieden?</li>
+        <li>Welche Interessen der Arbeitnehmer und Arbeitgeber waren euch wichtig?</li>
+        <li>Welche Risiken oder Nachteile nehmt ihr bewusst in Kauf?</li>
+        <li>Welche langfristigen Folgen erwartet ihr?</li>
+      </ul>
 
     </div>
 
-    <div class="actions">
-      <span id="hint">Lies die Fallakte sorgfältig.</span>
+    <textarea id="justification"
+      placeholder="Wir haben uns für diese Verteilung entschieden, weil ..."
+      rows="8"></textarea>
 
-      <button id="nextBtn"
-        onclick="nextStep()" disabled>
-        ENTSCHEIDUNG BESTÄTIGEN →
-      </button>
-    </div>
+    <p id="textMessage"></p>
+
+    <button onclick="finishGame()">
+      ABSCHLUSSBERICHT EINREICHEN →
+    </button>
 
   </div>
+
 </section>
 
 
-<!-- ENDERGEBNIS -->
+<!-- ERGEBNIS -->
+
 <section id="finish" class="hidden">
 
   <div class="panel end">
 
     <div class="eyebrow">EINSATZBERICHT · ABGESCHLOSSEN</div>
 
-    <h1>GUTE ARBEIT,<br><em>TASKFORCE.</em></h1>
+    <h1>MISSION<br><em>ERFÜLLT.</em></h1>
 
-    <div class="result-score" id="finalScore">0</div>
+    <h2>Eure Budgetverteilung</h2>
 
-    <p id="rank"></p>
-    <p id="finalText"></p>
+    <div id="finalBudget"></div>
 
-    <div class="panel">
-      <h3>Dein Bewertungsauftrag</h3>
+    <h2>Eure Begründung</h2>
 
-      <p>
-        Welche Maßnahme ist in welcher Situation sinnvoll?
-        Beziehe mindestens zwei Perspektiven ein:
-        Beschäftigte, Unternehmen oder Staat.
-        Nenne außerdem jeweils eine Grenze oder ein Risiko.
-      </p>
-    </div>
+    <div id="finalJustification" class="quote"></div>
+
+    <h2>Abschließende Bewertung</h2>
+
+    <p>
+      Eine wirtschaftspolitische Maßnahme kann nicht
+      unabhängig von ihrer konkreten Situation beurteilt
+      werden. Entscheidend sind ihre sozialen,
+      wirtschaftlichen und langfristigen Auswirkungen.
+    </p>
 
     <button onclick="location.reload()">
-      SPIEL NEU STARTEN ↻
+      NEUE SIMULATION STARTEN ↻
     </button>
 
   </div>
+
 </section>
 
 </main>
 
 
-<!-- QUELLENFENSTER -->
 <footer>
   <button onclick="document.getElementById('sources').showModal()">
     ⓘ QUELLEN
   </button>
 </footer>
 
+
 <dialog id="sources">
 
   <h2>Quellenverzeichnis</h2>
 
-  <h3>Schulbuch</h3>
   <p>
     Gemeinschaftskunde 11/12 – Wirtschaftspolitik und
     internationale Beziehungen, Kursstufe fünfstündig,
     herausgegeben von Erik Müller, Baden-Württemberg,
-    S. 127–129.
+    S. 128–129.
   </p>
 
-  <h3>Weitere Quellen</h3>
-
   <p>
-    Bundesministerium für Arbeit und Soziales:
-    <a href="https://www.bmas.de/DE/Arbeit/Arbeitsrecht/Mindestlohn/informationen-zum-mindestlohn.html">
-      Gesetzlicher Mindestlohn
+    <a href="https://www.bmas.de/DE/Arbeit/Arbeitsrecht/Mindestlohn/informationen-zum-mindestlohn.html"
+    target="_blank">
+      Bundesministerium für Arbeit und Soziales –
+      Mindestlohn
     </a>
   </p>
 
   <p>
-    Bundesministerium für Arbeit und Soziales:
-    <a href="https://www.bmas.de/DE/Arbeit/Arbeitsfoerderung/Beschaeftigungssicherung/kug.html">
+    <a href="https://www.bmas.de/DE/Arbeit/Arbeitsfoerderung/Beschaeftigungssicherung/kug.html"
+    target="_blank">
+      Bundesministerium für Arbeit und Soziales –
       Kurzarbeitergeld
     </a>
   </p>
 
   <p>
-    Bundesagentur für Arbeit:
-    <a href="https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/kurzarbeitergeld-arbeitnehmer">
-      Informationen zum Kurzarbeitergeld
+    <a href="https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/kurzarbeitergeld-arbeitnehmer"
+    target="_blank">
+      Bundesagentur für Arbeit –
+      Kurzarbeitergeld
     </a>
   </p>
 
