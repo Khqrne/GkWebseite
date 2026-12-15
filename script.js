@@ -1,12 +1,3 @@
-
-// =====================================
-// MISSION ARBEITSMARKT
-// SPIELMECHANIK
-// =====================================
-
-
-// BUDGET
-
 const measures = [
   "mindestlohn",
   "kurzarbeit",
@@ -26,10 +17,6 @@ let seconds = 300;
 let timerInterval;
 
 
-// =====================================
-// SPIEL STARTEN
-// =====================================
-
 function beginGame() {
 
   document.getElementById("start")
@@ -44,11 +31,6 @@ function beginGame() {
 
   startTimer();
 }
-
-
-// =====================================
-// PHASEN ANZEIGEN
-// =====================================
 
 function showPhase() {
 
@@ -78,11 +60,6 @@ function showPhase() {
     .style.width = ((phase - 1) / 3 * 100) + "%";
 
 }
-
-
-// =====================================
-// TIMER
-// =====================================
 
 function startTimer() {
 
@@ -135,11 +112,6 @@ function updateTimer() {
 
 }
 
-
-// =====================================
-// ZUR NÄCHSTEN PHASE
-// =====================================
-
 function nextPhase(next) {
 
   if (next === 3) {
@@ -166,11 +138,6 @@ function nextPhase(next) {
   startTimer();
 
 }
-
-
-// =====================================
-// BUDGET VERTEILEN
-// =====================================
 
 function updateBudget() {
 
@@ -234,19 +201,12 @@ function updateBudget() {
 }
 
 
-// =====================================
-// AUSWIRKUNGEN DER ENTSCHEIDUNGEN
-// =====================================
-
 function showConsequences() {
 
   const result =
     document.getElementById("consequences");
 
   let content = "";
-
-
-  // MINDESTLOHN
 
   if (budget.mindestlohn >= 30) {
 
@@ -292,9 +252,6 @@ function showConsequences() {
     `;
 
   }
-
-
-  // KURZARBEITERGELD
 
   if (budget.kurzarbeit >= 30) {
 
@@ -342,9 +299,6 @@ function showConsequences() {
 
   }
 
-
-  // WEITERBILDUNG
-
   if (budget.weiterbildung >= 20) {
 
     content += `
@@ -374,9 +328,6 @@ function showConsequences() {
     `;
 
   }
-
-
-  // ARBEITSVERMITTLUNG
 
   if (budget.vermittlung >= 20) {
 
@@ -412,11 +363,6 @@ function showConsequences() {
 
 }
 
-
-// =====================================
-// SPIEL ABSCHLIESSEN
-// =====================================
-
 function finishGame() {
 
   const text =
@@ -439,9 +385,6 @@ function finishGame() {
 
   document.getElementById("finish")
     .classList.remove("hidden");
-
-
-  // BUDGETVERTEILUNG ANZEIGEN
 
   const labels = {
     mindestlohn: "Mindestlohnkontrollen",
@@ -467,9 +410,6 @@ function finishGame() {
 
   document.getElementById("finalBudget")
     .innerHTML = output;
-
-
-  // BEGRÜNDUNG ANZEIGEN
 
   document.getElementById("finalJustification")
     .textContent = text;
